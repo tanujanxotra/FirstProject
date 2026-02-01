@@ -1,0 +1,56 @@
+header{
+  /* border: 1px solid black; */
+  /* background-color: aqua; */
+  background-color: #FFC0CB;
+}
+.header-left img{
+  width: 90px;
+}
+
+.header-right ul{
+  text-decoration: none;
+  list-style: none;
+  display: flex;
+  justify-content: right;
+}
+.header-right ul li{
+  padding: 10px;
+      font-size: 22px;
+    font-weight: 500;
+    color: white;
+}
+ol li{
+  list-style: upper-latin;
+}
+
+footer{
+  color: white;
+  background-color: #FFC0CB;
+}
+
+.about-left h2{
+    color: blueviolet;
+    font-size: 46px;
+    margin-bottom: 20px;
+}
+.content-right h2{
+      color: blueviolet;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.about-right img{
+  border-radius: 35px;
+      outline: 1px solid white;
+    outline-offset: -20px;
+}
+.about-section{
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+main{
+      background: gainsboro;
+    padding: 40px 0px 40px 0px;
+}
+  .header-right{
+        padding-top: 15px;
+  }
